@@ -39,4 +39,6 @@
  ## Note
  - All scripts I added are inside the **GameRemake** folder.  
  - Start with the **Menu** scene.
- - Using **Unity 6** to develop the project.  
+ - Using **Unity 6** to develop the project.
+ ## Youtube
+https://youtu.be/iJZo6lOmg8Q
