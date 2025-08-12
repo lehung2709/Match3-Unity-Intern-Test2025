@@ -1,6 +1,5 @@
 # Match3-Unity-Intern-Test2025
-> This test project was developed using **Unity 6** .
-
+> This test project was developed using **Unity 6**. It took 4 hours to complete.
 
 ## **Task 1**
  Re-skinned all items into fish.
